@@ -43,10 +43,10 @@ const Footer = () => {
                         <h5 className="fw-bold mb-4">Get In Touch</h5>
                         <Stack gap={2} className="text-secondary">
                             <div className="d-flex align-items-center">
-                                <span className="me-2">📍</span> 123 Tech Street, Egypt
+                                <span className="me-2">📍</span> cairo , suez
                             </div>
                             <div className="d-flex align-items-center">
-                                <span className="me-2">📞</span> +20 123 456 789
+                                <span className="me-2">📞</span> +201011663023
                             </div>
                             <div className="d-flex align-items-center">
                                 <span className="me-2">✉️</span> support@techstore.com

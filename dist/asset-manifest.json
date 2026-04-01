@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Tech-ecommerce/static/css/main.7f62b1f1.css",
+    "main.js": "/Tech-ecommerce/static/js/main.9641852a.js",
+    "static/js/453.658405ce.chunk.js": "/Tech-ecommerce/static/js/453.658405ce.chunk.js",
+    "index.html": "/Tech-ecommerce/index.html",
+    "main.7f62b1f1.css.map": "/Tech-ecommerce/static/css/main.7f62b1f1.css.map",
+    "main.9641852a.js.map": "/Tech-ecommerce/static/js/main.9641852a.js.map",
+    "453.658405ce.chunk.js.map": "/Tech-ecommerce/static/js/453.658405ce.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f62b1f1.css",
+    "static/js/main.9641852a.js"
+  ]
+}
